@@ -141,8 +141,6 @@ Clique em "Carregar sem compactação"
 Selecione a pasta dist
 
 ## Gerência do Projeto
-### Requisitos (funcionais e não funcionais)
-
 
 ### Requisitos Funcionais (RF)
 
@@ -205,3 +203,37 @@ Selecione a pasta dist
   1. O usuário abre o pop-up.
   2. O usuário acessa a aba de ranking.
   3. O sistema exibe o ranking geral.
+
+## Histórias de usuário
+
+### História 01: Envio de Feedback
+
+**Como** colaborador,  
+**quero** poder enviar um feedback rápido para um colega,  
+**para que** eu possa reconhecer algo bom ou sugerir melhorias de forma direta.
+
+### História 02: Recebimento de Feedback
+
+**Como** usuário,  
+**quero** visualizar os feedbacks que recebi,  
+**para que** eu entenda como estou sendo percebido pelos meus colegas.
+
+### História 03: Visualizar Ranking
+
+**Como** colaborador,  
+**quero** ver um ranking dos usuários mais reconhecidos,  
+**para que** eu saiba quem está se destacando na equipe.
+
+### História 04: Pop-up de Feedback
+
+**Como** usuário,  
+**quero** que a interface de feedback apareça automaticamente em um pop-up,  
+**para que** eu não precise sair da minha rotina de trabalho para acessá-la.
+
+
+### História 05: Identificação de Usuário
+
+**Como** sistema,  
+**quero** identificar o usuário logado automaticamente,  
+**para que** os feedbacks enviados e recebidos sejam associados corretamente.
+
