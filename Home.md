@@ -97,7 +97,7 @@ A estrutura da lógica está preparada para consumir e enviar dados via API REST
 ## Guia de Instalação e Execução
 ### Como fazer deploy.
 
-- Pré-requisitos
+-Pré-requisitos
 Certifique-se de ter as seguintes ferramentas instaladas:
 
 Node.js (versão 16 ou superior): https://nodejs.org/
@@ -106,7 +106,7 @@ npm (vem junto com o Node)
 
 Navegador Chrome (para rodar a extensão)
 
-- Como rodar o projeto localmente 
+-Como rodar o projeto localmente 
 
 Clone o repositório
 
