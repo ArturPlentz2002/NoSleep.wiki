@@ -28,3 +28,13 @@ Essa solução visa estimular uma cultura de feedback contínuo, reduzir barreir
 -  Geração de relatórios estatísticos ou gráficos.
 -  Interface para dispositivos móveis.
 -  Integrações completas com plataformas como Slack ou Teams (em fase de planejamento).
+
+## Motivação
+
+O feedback é uma das ferramentas mais valiosas para o crescimento individual e coletivo. Ele pode ser positivo, como um reconhecimento por um bom trabalho, ou construtivo, como uma sugestão de melhoria. Em ambos os casos, quando bem utilizado, o feedback fortalece equipes, melhora a comunicação e impulsiona resultados.
+
+Apesar da sua importância, muitas vezes o feedback acaba sendo esquecido no dia a dia, seja por falta de tempo, de hábito ou de ferramentas que tornem esse processo mais simples.
+
+Foi pensando nisso que criamos o **NoSleep** — uma extensão de navegador leve e prática, que permite enviar e receber feedbacks de forma rápida, direta e sem sair do seu fluxo de trabalho. Seja para agradecer, elogiar ou apontar algo que pode ser melhorado, o NoSleep torna essa troca mais acessível, constante e natural.
+
+Porque dar feedback não precisa ser complicado — e não deveria acontecer só de vez em quando.
