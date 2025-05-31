@@ -7,3 +7,24 @@ O objetivo do nosso software é proporcionar um ambiente prático, rápido e int
 Como diferencial, a aplicação é implementada como uma extensão em forma de pop-up no navegador, permitindo que o usuário interaja com o sistema sem sair do seu fluxo de trabalho. Além disso, ela é projetada para se integrar com ferramentas de comunicação já existentes, oferecendo uma experiência fluida e integrada ao ecossistema do usuário.
 
 Essa solução visa estimular uma cultura de feedback contínuo, reduzir barreiras para o compartilhamento de reconhecimentos e facilitar o acompanhamento do desempenho e da colaboração em equipe.
+
+## Escopo 
+
+###  Funcionalidades incluídas no escopo:
+
+-  Envio rápido de feedbacks positivos (ex: “Parabéns!”, “Boa contribuição!”).
+-  Visualização de feedbacks recebidos por meio de um histórico.
+-  Exibição de um ranking com os usuários mais reconhecidos.
+-  Interface leve e acessível via pop-up da extensão.
+-  Armazenamento temporário de dados localmente (sem backend).
+-  Atualização dinâmica da interface usando React com Vite.
+-  Suporte básico à privacidade: feedbacks não são compartilhados externamente.
+
+###  Fora do escopo (por enquanto):
+
+-  Autenticação de usuários (login com conta).
+-  Armazenamento em nuvem ou persistência em banco de dados externo.
+-  Painel de administração ou controle de moderação.
+-  Geração de relatórios estatísticos ou gráficos.
+-  Interface para dispositivos móveis.
+-  Integrações completas com plataformas como Slack ou Teams (em fase de planejamento).
