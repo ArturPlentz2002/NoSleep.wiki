@@ -140,4 +140,34 @@ Clique em "Carregar sem compactação"
 
 Selecione a pasta dist
 
+## Gerência do Projeto
+### Requisitos (funcionais e não funcionais)
+
+
+### Requisitos Funcionais (RF)
+
+| Código  | Descrição                                                                 |
+|---------|---------------------------------------------------------------------------|
+| **RF01** | O sistema deve permitir que o usuário envie um feedback.                 |
+| **RF02** | O sistema deve permitir que o usuário visualize os feedbacks recebidos.  |
+| **RF03** | O sistema deve exibir um ranking com os usuários mais reconhecidos.      |
+| **RF04** | O sistema deve abrir automaticamente um pop-up com a interface da extensão. |
+| **RF05** | O sistema deve limitar o envio de feedbacks por sessão (ex: evitar spam). |
+| **RF06** | O sistema deve identificar o usuário (por nome ou ID do sistema de comunicação). |
+| **RF07** | O sistema deve destacar os 3 primeiros colocados no ranking.             |
+
+---
+
+### Requisitos Não Funcionais (RNF)
+
+| Código   | Descrição                                                                  |
+|----------|----------------------------------------------------------------------------|
+| **RNF01** | A extensão deve ser leve, com tempo de carregamento inferior a 2 segundos. |
+| **RNF02** | A interface deve ser responsiva e intuitiva.                              |
+| **RNF03** | O código deve seguir boas práticas de desenvolvimento (ex: modularização). |
+| **RNF04** | O sistema deve utilizar tecnologias modernas (React + Vite).              |
+| **RNF05** | A extensão deve ser compatível com navegadores baseados em Chromium.      |
+| **RNF06** | O sistema deve manter a privacidade dos dados dos usuários.               |
+| **RNF07** | O sistema deve funcionar mesmo em ambientes com conexão limitada.         |
+
 
