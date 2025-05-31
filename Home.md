@@ -38,3 +38,16 @@ Apesar da sua importância, muitas vezes o feedback acaba sendo esquecido no dia
 Foi pensando nisso que criamos o **NoSleep** — uma extensão de navegador leve e prática, que permite enviar e receber feedbacks de forma rápida, direta e sem sair do seu fluxo de trabalho. Seja para agradecer, elogiar ou apontar algo que pode ser melhorado, o NoSleep torna essa troca mais acessível, constante e natural.
 
 Porque dar feedback não precisa ser complicado — e não deveria acontecer só de vez em quando.
+
+## Público-alvo
+
+O NoSleep é voltado para pessoas e equipes que buscam melhorar a comunicação e o reconhecimento mútuo no ambiente digital, especialmente em contextos colaborativos.
+
+### Quem se beneficia com o NoSleep:
+
+- **Profissionais que trabalham remotamente** e precisam de uma forma rápida de trocar feedbacks sem sair de ferramentas como o navegador, Slack ou plataformas de gestão.
+- **Estudantes e grupos acadêmicos** que desenvolvem projetos em equipe e desejam manter uma cultura de troca constante de opiniões e sugestões.
+- **Times de empresas e startups** que valorizam a cultura do feedback contínuo e desejam uma solução leve e integrada ao fluxo de trabalho.
+- **Usuários de ferramentas de colaboração online** que sentem falta de um canal direto e informal para reconhecimento e melhoria entre colegas.
+
+O foco é atender pessoas que querem **trocar feedbacks positivos ou construtivos de forma prática, acessível e frequente**, sem a burocracia de sistemas complexos.
