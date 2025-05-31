@@ -94,4 +94,50 @@ Pode futuramente se conectar com APIs ou persistência local.
 - Padrão REST (planejado)
 A estrutura da lógica está preparada para consumir e enviar dados via API REST no futuro.
 
+## Guia de Instalação e Execução
+### Como fazer deploy.
+
+- Pré-requisitos
+Certifique-se de ter as seguintes ferramentas instaladas:
+
+Node.js (versão 16 ou superior): https://nodejs.org/
+
+npm (vem junto com o Node)
+
+Navegador Chrome (para rodar a extensão)
+
+- Como rodar o projeto localmente 
+
+Clone o repositório
+
+git clone https://github.com/seu-usuario/nosleep.git
+cd nosleep/feedback-extension
+Instale as dependências
+
+Acesse no navegador o endereço mostrado no terminal, geralmente:
+
+arduino
+Copiar
+Editar
+http://localhost:5173
+
+-Como empacotar e instalar como extensão de navegador (Deploy local)
+Build do projeto
+
+bash
+Copiar
+Editar
+npm run build
+Uma pasta chamada dist será gerada. Ela contém a versão final da extensão.
+
+Carregar no navegador (Chrome/Edge)
+
+Vá em chrome://extensions/
+
+Ative o modo Desenvolvedor
+
+Clique em "Carregar sem compactação"
+
+Selecione a pasta dist
+
 
