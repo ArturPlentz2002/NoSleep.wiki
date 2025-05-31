@@ -170,4 +170,38 @@ Selecione a pasta dist
 | **RNF06** | O sistema deve manter a privacidade dos dados dos usuários.               |
 | **RNF07** | O sistema deve funcionar mesmo em ambientes com conexão limitada.         |
 
+## Casos de uso
 
+### Caso de Uso 01: Enviar Feedback
+
+- **ID:** CU01  
+- **Ator Principal:** Usuário  
+- **Descrição:** Permite ao usuário enviar um feedback para outro colaborador.  
+- **Pré-condições:** A extensão deve estar instalada e ativa no navegador.  
+- **Fluxo Principal:**
+  1. O usuário abre o pop-up da extensão.
+  2. O usuário digita o nome do destinatário.
+  3. O usuário escreve a mensagem de feedback.
+  4. O usuário clica em “Enviar”.
+  5. O sistema registra o feedback e exibe uma confirmação.
+
+### Caso de Uso 02: Visualizar Feedbacks Recebidos
+
+- **ID:** CU02  
+- **Ator Principal:** Usuário  
+- **Descrição:** Exibe ao usuário os feedbacks recebidos.  
+- **Pré-condições:** O usuário deve estar identificado e possuir feedbacks recebidos.  
+- **Fluxo Principal:**
+  1. O usuário abre o pop-up.
+  2. O sistema exibe uma lista dos feedbacks recebidos.
+
+### Caso de Uso 03: Visualizar Ranking
+
+- **ID:** CU03  
+- **Ator Principal:** Usuário  
+- **Descrição:** Mostra um ranking com os usuários mais reconhecidos com base na quantidade de feedbacks recebidos.  
+- **Pré-condições:** O sistema deve conter dados de feedbacks enviados.  
+- **Fluxo Principal:**
+  1. O usuário abre o pop-up.
+  2. O usuário acessa a aba de ranking.
+  3. O sistema exibe o ranking geral.
