@@ -237,3 +237,10 @@ Selecione a pasta dist
 **quero** identificar o usuário logado automaticamente,  
 **para que** os feedbacks enviados e recebidos sejam associados corretamente.
 
+## Equipe 
+- Arthur Blasi (Nome no gitHub: ArthurBlasi)
+- Artur Plentz (Nome no gitHub: ArturPlentz2002)
+- João Vitor Krampe (Nome no gitHub: JoaoKS1)
+- Thiago Cardoso (Nome no gitHub: magotiti)
+- Letícia Davi (Nome no gitHub: leticiadavinunes)
+
