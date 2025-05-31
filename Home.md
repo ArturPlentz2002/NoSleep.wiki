@@ -61,3 +61,28 @@ TypeScript - Superset de JavaScript para tipagem estática
 Vite - Ferramenta de build e servidor de desenvolvimento rápido 
 
 Axios - Cliente HTTP para integração com APIs 
+
+## Documentos Técnicos
+## Arquitetura do sistema 
+
+### Arquitetura em Camadas 
+
+- Camada de Apresentação (Interface do Usuário)
+Responsável por exibir a interface gráfica e interagir com o usuário.
+
+Construída com React + TypeScript, usando componentes reutilizáveis.
+
+Exibe listas de feedbacks, botões de ação, formulários, rankings etc.
+
+- Camada de Lógica de Aplicação (Controle)
+Controla o comportamento da interface com base nas ações do usuário.
+
+Contém funções, hooks e lógica de estado (useState, useEffect) para manipular dados e acionar reações.
+
+Filtra o que vai para a visualização e quando.
+- Camada de Dados (Modelo)
+Responsável por armazenar e estruturar os dados da aplicação em memória.
+
+Usa o estado do React para representar entidades como "feedback", "usuário", "ranking", etc.
+
+Pode futuramente se conectar com APIs ou persistência local.
