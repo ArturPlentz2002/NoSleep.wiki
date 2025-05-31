@@ -51,3 +51,13 @@ O NoSleep é voltado para pessoas e equipes que buscam melhorar a comunicação 
 - **Usuários de ferramentas de colaboração online** que sentem falta de um canal direto e informal para reconhecimento e melhoria entre colegas.
 
 O foco é atender pessoas que querem **trocar feedbacks positivos ou construtivos de forma prática, acessível e frequente**, sem a burocracia de sistemas complexos.
+
+## Tecnologias principais
+
+React - Biblioteca JavaScript para construção da interface do usuário 
+
+TypeScript - Superset de JavaScript para tipagem estática 
+
+Vite - Ferramenta de build e servidor de desenvolvimento rápido 
+
+Axios - Cliente HTTP para integração com APIs 
