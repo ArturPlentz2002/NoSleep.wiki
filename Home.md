@@ -91,14 +91,6 @@ Pode futuramente se conectar com APIs ou persistência local.
 
 - Princípios SOLID 
 
-Princípio | Aplicação no projeto
-
-S — Single Responsibility | Os componentes React possuem responsabilidades únicas (ex: um card mostra ranking, outro mostra feedback).
-O — Open/Closed | Componentes podem ser estendidos via props, sem alterar código interno.
-L — Liskov Substitution | Ainda não aplicável, pois não há herança, mas os componentes são substituíveis sem quebrar a aplicação.
-I — Interface Segregation | Aplicável indiretamente, via props específicas por componente.
-D — Dependency Inversion | Não utilizado ainda (sem injeção de dependência).
-
 - Padrão REST (planejado)
 A estrutura da lógica está preparada para consumir e enviar dados via API REST no futuro.
 
